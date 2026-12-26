@@ -1,0 +1,6 @@
+Scripture data used by Brian (GLOR AI) in the Kingdom ARC Apostolic School of Leadership
+
+Hebrew Old Testament: Open Scriptures Hebrew Bible (OSHB), based on the Westminster Leningrad Codex (public domain). Morphology and lemma tagging: CC BY 4.0, Open Scriptures. https://github.com/openscriptures/morphhb
+Greek New Testament: SBL Greek New Testament (SBLGNT), Michael W. Holmes, ed., (c) 2010 Society of Biblical Literature and Logos Bible Software, used under the SBLGNT license. Morphology and lemmatization: MorphGNT, J. K. Tauber, CC BY-SA 3.0. https://github.com/morphgnt/sblgnt
+Strong's Hebrew and Greek dictionaries: James Strong (1890, 1894), public domain; JSON edition (c) Open Scriptures, CC BY-SA. https://github.com/openscriptures/strongs
+Cantillation marks were removed from the Hebrew text for readability.
